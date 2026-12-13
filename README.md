@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (15 Live Guides)
+## Citation-Ready Formula Guides (16 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -29,6 +29,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 13. [Unix Timestamp, ISO-8601 Timezone, Leap Year & Cron Formulas](https://toolgallery.pages.dev/guides/date-time-timezone-unix-formulas/)
 14. [Statistics, Standard Deviation, Z-Score & Probability Formulas](https://toolgallery.pages.dev/guides/statistics-probability-standard-deviation-formulas/)
 15. [IPv4 CIDR Subnetting, Usable Hosts & Bandwidth Transfer Formulas](https://toolgallery.pages.dev/guides/networking-subnet-cidr-ipv4-formulas/)
+16. [Regex Patterns, SQL Window Functions, HTTP Status & JWT Anatomy](https://toolgallery.pages.dev/guides/regex-cron-sql-developer-patterns/)
 
 ## Python Reference Module
 
