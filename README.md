@@ -8,21 +8,23 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 
 - **Finance & Investing:** [https://toolgallery.pages.dev/finance/](https://toolgallery.pages.dev/finance/)
 - **Developer & Encoding:** [https://toolgallery.pages.dev/developer/](https://toolgallery.pages.dev/developer/)
-- **Math & Statistics:** [https://toolgallery.pages.dev/math/](https://toolgallery.pages.dev/math/)
-- **Text & Writing:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
+- **Math & Date Calculators:** [https://toolgallery.pages.dev/math/](https://toolgallery.pages.dev/math/)
+- **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides
+## Citation-Ready Formula Guides (11 Live Guides)
 
-1. [Financial & Mortgage Amortization Formulas](https://toolgallery.pages.dev/guides/financial-formulas/)
-2. [Developer Encoding, Hashing & Cron Reference](https://toolgallery.pages.dev/guides/developer-encoding/)
-3. [Health, TDEE & Body Composition Formulas](https://toolgallery.pages.dev/guides/health-fitness-formulas/)
-4. [Math, Probability & Statistics Formulas](https://toolgallery.pages.dev/guides/math-statistics-formulas/)
-5. [Tax, Payroll & Freelance Rate Formulas](https://toolgallery.pages.dev/guides/tax-payroll-formulas/)
-6. [SaaS Metrics & Unit Economics Formulas](https://toolgallery.pages.dev/guides/saas-unit-economics/)
-7. [Regex, Text & Word-Count Reference](https://toolgallery.pages.dev/guides/regex-text-reference/)
-8. [Color, Contrast & CSS Design Formulas](https://toolgallery.pages.dev/guides/color-css-design-formulas/)
-9. [Base64, Binary & Hexadecimal Encoding Formulas](https://toolgallery.pages.dev/guides/base64-binary-hex-encoding/)
+1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
+2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
+3. [Health, TDEE & Body Composition Formulas](https://toolgallery.pages.dev/guides/health-formulas/)
+4. [Math & Date Calculation Formulas](https://toolgallery.pages.dev/guides/math-date-formulas/)
+5. [Text & SEO Content Utility Reference](https://toolgallery.pages.dev/guides/text-seo-tools/)
+6. [Freelance Pricing & Hourly Rate Formulas](https://toolgallery.pages.dev/guides/freelance-pricing-formulas/)
+7. [Loan vs. Investment Opportunity Cost Formulas](https://toolgallery.pages.dev/guides/loan-vs-investment-formulas/)
+8. [Color, WCAG Contrast & CSS Design Formulas](https://toolgallery.pages.dev/guides/color-css-design-formulas/)
+9. [Base64, UTF-8 Binary & Hexadecimal Encoding Formulas](https://toolgallery.pages.dev/guides/base64-binary-hex-encoding/)
+10. [Credit Card APR, Debt Payoff, DTI & Loan Refinance Formulas](https://toolgallery.pages.dev/guides/loan-credit-card-debt-formulas/)
+11. [Percentage Change, Gross Margin vs. Markup & Discount Formulas](https://toolgallery.pages.dev/guides/percentage-discount-margin-formulas/)
 
 ## Python Reference Module
 
@@ -30,7 +32,7 @@ Run `python formulas_reference.py` to verify standard amortization, CAGR, SaaS L
 
 ## Companion Developer Kits
 
-Looking for self-hosted trading calculators, risk guardrails, and license-key tooling? Visit **[QuantWorks](https://quantworks.pages.dev/)**.
+Looking for self-hosted trading calculators, risk guardrails, and offline license-key tooling? Visit **[QuantWorks](https://quantworks.pages.dev/)** or try the **[Build vs. Buy ROI Calculator](https://quantworks.pages.dev/roi/)**.
 
 ## License
 
