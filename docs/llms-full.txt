@@ -1,0 +1,147 @@
+# ToolGallery — Complete LLM Reference Directory (llms-full.txt)
+
+> 118 free, 100% client-side browser calculators, converters, and developer utilities with citation-ready formulas, worked examples, and zero sign-up.
+
+## Core Hubs & Feeds
+- Hub Home: https://toolgallery.pages.dev/
+- RSS 2.0 Feed: https://toolgallery.pages.dev/rss.xml
+- Sitemap: https://toolgallery.pages.dev/sitemap.xml
+- Summary llms.txt: https://toolgallery.pages.dev/llms.txt
+
+## 5 Category Silos
+- Finance Calculators: https://toolgallery.pages.dev/finance/
+- Health & Fitness Calculators: https://toolgallery.pages.dev/health/
+- Developer & SEO Utilities: https://toolgallery.pages.dev/developer/
+- Math & Date Calculators: https://toolgallery.pages.dev/math/
+- Text & Writing Tools: https://toolgallery.pages.dev/text/
+
+## 5 Citation-Ready Formula Pillar Guides
+- Finance Formulas Guide: https://toolgallery.pages.dev/guides/finance-formulas/
+- Developer & SEO Cheat Sheet: https://toolgallery.pages.dev/guides/developer-cheatsheet/
+- Health & Nutrition Formulas: https://toolgallery.pages.dev/guides/health-formulas/
+- Math & Date Formulas: https://toolgallery.pages.dev/guides/math-date-formulas/
+- Text & SEO Utilities Guide: https://toolgallery.pages.dev/guides/text-seo-tools/
+
+## All 118 Individual Clean-Domain Browser Tools
+- [Add Prefix and Suffix to Lines — Free Online Text Tool](https://addprefixsuffix.web.app/): Wrap every line of a list with a prefix and suffix — perfect for building SQL VALUES, quotes or markup lists.
+- [Word Sort by Length — Free Online Text Tool](https://alphabetsorter.web.app/): Sort words inside a sentence by length, shortest to longest or longest first. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Anagram Checker — Free Online Text Tool](https://anagramcheck.web.app/): See if two words use exactly the same letters. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Base64 Decoder — Free Online Developer Tool](https://basedecodekit.web.app/): Decode Base64 text back into readable plain text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Base64 Encoder — Free Online Developer Tool](https://baseencodekit.web.app/): Encode plain text to Base64 for APIs, tokens and data URLs. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Binary to Text — Free Online Developer Tool](https://binarytotext.web.app/): Convert binary octets back into normal text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Birthday Countdown — Free Online Date & Time Tool](https://birthdaycountdown.web.app/): Find out how many days until your next birthday, which weekday it falls on and how old you will turn.
+- [Biweekly Pay Calculator — Free Online Finance Tool](https://biweeklypay.web.app/): Convert biweekly pay to monthly and annual, and see yearly paychecks. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Body Fat Calculator (Navy Method) — Free Online Health Tool](https://bodyfatnavy.web.app/): Estimate body fat percentage with tape measurements. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [50/30/20 Budget Calculator — Free Online Finance Tool](https://budgetrule.web.app/): Split monthly income into needs, wants and savings using the 50/30/20 rule. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Business Days Calculator — Free Online Date & Time Tool](https://businessdays.web.app/): Count working days between dates excluding weekends. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Caesar Cipher — Free Online Developer Tool](https://caesarshiftkit.web.app/): Encrypt or decrypt text with any Caesar shift from 1 to 25. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Calorie Deficit Calculator — Free Online Health Tool](https://caloriedeficit.web.app/): Set a daily calorie target from your maintenance level and see the expected weekly and monthly weight change.
+- [Calories Burned Calculator — Free Online Health Tool](https://caloriesburned.web.app/): Estimate calories burned by activity using MET values. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Case Converter — Free Online Text Tool](https://caseconverter.web.app/): Convert text between UPPER, lower, Title, Sentence, camelCase, snake_case and more. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Complementary Color Finder — Free Online Converters & Calculators Tool](https://colorcomplement.web.app/): Find the complementary opposite color of any hex code. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Color Shades Generator — Free Online Developer Tool](https://colorshades.web.app/): Generate lighter and darker variants of any hex colour to build a consistent palette for a UI.
+- [Add Commas to Text — Free Online Text Tool](https://commaadder.web.app/): Join words into a comma-separated list or add serial commas. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Color Contrast Checker — Free Online Developer Tool](https://contrastchecker.web.app/): Check text and background contrast against WCAG AA and AAA thresholds, with the exact ratio and a pass verdict.
+- [Countdown to Date — Free Online Date & Time Tool](https://countdowndate.web.app/): See exactly how long until any event date. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Count Occurrences of a Word — Free Online Text Tool](https://countoccurrences.web.app/): Count how many times a word or phrase appears in a text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Credit Card Payoff Calculator — Free Online Finance Tool](https://creditcardpayoff.web.app/): Find how many months and how much interest it takes to clear a card balance. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Credit Utilization Calculator — Free Online Finance Tool](https://creditutilization.web.app/): Check the credit utilisation ratio that drives roughly 30% of your credit score, and see what balance would hit a target ratio.
+- [Cron Expression Parser — Free Online Developer Tool](https://cronparser.web.app/): Explain any five-field cron expression in plain English and preview the next run times, so schedules stop being guesswork.
+- [CSS Minifier — Free Online Developer Tool](https://cssminifier.web.app/): Compress CSS by removing comments and whitespace, with a before/after byte count so you can see the win.
+- [CSV to JSON Converter — Free Online Developer Tool](https://csvtojson.web.app/): Convert CSV data into clean JSON instantly in your browser, with the first row treated as field names.
+- [CSV to List — Free Online Text Tool](https://csvtolist.web.app/): Split a comma-separated line into a clean one-item-per-line list, respecting quoted values.
+- [Date Add Days Calculator — Free Online Date & Time Tool](https://dateadddays.web.app/): Add or subtract days, weeks or months from any date. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Date Time Format Converter — Free Online Date & Time Tool](https://datetimeconverter.web.app/): Convert between ISO, US and long date formats quickly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Days Between Two Dates — Free Online Date & Time Tool](https://daysbetweendates.web.app/): Count days, weeks and business days between two dates. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Decimal to Fraction Converter — Free Online Converters & Calculators Tool](https://decimalfraction.web.app/): Turn any decimal into an exact simplified fraction. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Discount Price Calculator — Free Online Finance Tool](https://discountprice.web.app/): Find the sale price and money saved from any discount. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Duplicate Word Finder — Free Online Text Tool](https://duplicatewordfinder.web.app/): Spot repeated words and duplicate lines in your writing. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Time Duration Calculator — Free Online Date & Time Tool](https://durationadder.web.app/): Add or subtract two durations of hours, minutes and seconds and get a clean normalised total.
+- [Email Extractor — Free Online Text Tool](https://extractemails.web.app/): Extract every email address from a messy text or website snippet. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Number Extractor — Free Online Text Tool](https://extractnumbers.web.app/): Pull out all numbers from text, including decimals, and total them. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [URL Extractor — Free Online Text Tool](https://extracturls.web.app/): Extract all http(s) links and domain names from any text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Find and Replace Text — Free Online Text Tool](https://findreplace.web.app/): Replace every occurrence of a word or phrase in text instantly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [FIRE Number Calculator — Free Online Finance Tool](https://firenumber.web.app/): Estimate the nest egg needed for financial independence with the 4% rule. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Font Size Scale Generator — Free Online Developer Tool](https://fontsizescale.web.app/): Build a modular type scale from a base size and ratio so headings and body text stay proportionate.
+- [Freelance Rate Calculator — Free Online Finance Tool](https://freelancerate.web.app/): Work out the hourly rate you must charge to hit a target income. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [CSS Gradient Generator — Free Online Developer Tool](https://gradientgenerator.web.app/): Create a linear or radial CSS gradient between two colours at any angle and copy the ready-to-use rule.
+- [Hex to RGB Converter — Free Online Converters & Calculators Tool](https://hexrgbconverter.web.app/): Convert hex color codes like #ff5733 to RGB and RGBA. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Hex to Text Converter — Free Online Developer Tool](https://hextotext.web.app/): Decode hexadecimal byte strings into readable text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Hourly to Salary Calculator — Free Online Finance Tool](https://hourlytosalary.web.app/): Turn an hourly wage into annual, monthly and weekly income. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [HTML Escape — Free Online Developer Tool](https://htmlescape.web.app/): Escape HTML special characters so text renders literally on pages. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [HTML Unescape — Free Online Developer Tool](https://htmlunescape.web.app/): Turn escaped HTML entities back into normal characters. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [HTTP Status Code Lookup — Free Online Developer Tool](https://httpstatuscodes.web.app/): Look up the meaning of any HTTP status code instantly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Ideal Weight Calculator — Free Online Health Tool](https://idealweight.web.app/): Estimate healthy body weight ranges using the Devine and BMI methods. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Calories Needed to Lose Weight — Free Online Health Tool](https://iifymmacros.web.app/): Compute a safe daily calorie target for losing 0.5 to 1 kg per week. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Invoice Total Calculator — Free Online Finance Tool](https://invoicetotal.web.app/): Total an invoice with quantity, unit price, discount and tax. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [JavaScript Minifier — Free Online Developer Tool](https://jsminifier.web.app/): Strip comments and unnecessary whitespace from JavaScript and see exactly how many bytes you saved.
+- [JSON to CSV Converter — Free Online Developer Tool](https://jsonarraytocsv.web.app/): Flatten an array of JSON objects into CSV that opens cleanly in Excel, Sheets or any data tool.
+- [Justify Text — Free Online Text Tool](https://justifytext.web.app/): Pad text lines to a fixed width for reports, terminal output or monospaced layouts.
+- [Keep Only Letters — Free Online Text Tool](https://keepletters.web.app/): Strip numbers, symbols and spaces, keeping clean alphabetical text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Keyword Combiner — Free Online SEO Tool](https://keywordcombiner.web.app/): Combine two lists of words into long-tail keyword ideas. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Keyword Density Checker — Free Online Text Tool](https://keyworddensitykit.web.app/): Measure keyword density and top phrases for SEO writing. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Leetspeak Translator — Free Online Text Tool](https://leetspeak.web.app/): Convert text to leetspeak (1337) or back to plain text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Letter Counter — Free Online Text Tool](https://lettercounter.web.app/): Count how many letters, digits, spaces and punctuation marks a text contains. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [List to CSV — Free Online Text Tool](https://listtocsv.web.app/): Turn a plain list of values into a comma-separated line, with optional quoting for spreadsheet-safe output.
+- [Markdown to HTML Converter — Free Online Developer Tool](https://markdowntohtml.web.app/): Convert Markdown into clean HTML with headings, bold, links, lists and code blocks, entirely in your browser.
+- [Meta Tag Generator — Free Online SEO Tool](https://metataggenerator.web.app/): Generate ready-to-paste SEO and Open Graph meta tags for any page. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [NATO Phonetic Alphabet Translator — Free Online Text Tool](https://natoalphabet.web.app/): Spell words using the NATO phonetic alphabet (Alpha, Bravo, Charlie...). Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Net Worth Calculator — Free Online Finance Tool](https://networthcalculator.web.app/): Add up cash, investments, property and other assets against your debts to get a single honest net worth number.
+- [Omni Calculator — Free Online Health Tool](https://omnicalculator.web.app/): Solve for one unknown in simple one-variable formulas quickly (P=IV, V=IR, F=ma). Free, instant and private: it runs entirely in your browser with no sign-up.
+- [One Rep Max Calculator — Free Online Health Tool](https://onerepmaxkit.web.app/): Estimate your one-rep max from any set using the Epley and Brzycki formulas, with a training percentage table.
+- [Palindrome Checker — Free Online Text Tool](https://palindromecheck.web.app/): Check if a word or phrase reads the same forwards and backwards. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Paragraph Splitter — Free Online Text Tool](https://paragraphsplitter.web.app/): Split long text into paragraphs at every N sentences. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Text to Phonetic (Sound) Spelling — Free Online Text Tool](https://phoneticreader.web.app/): Spell text using simple sound-friendly words for clear dictation. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Profit Margin Calculator — Free Online Finance Tool](https://profitmargin.web.app/): Calculate gross profit margin, markup and profit from cost and price. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Daily Protein Calculator — Free Online Health Tool](https://proteinintake.web.app/): Find how many grams of protein you need based on weight and goals. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Quote Extractor — Free Online Text Tool](https://quoteextractor.web.app/): Pull all quoted phrases (single or double quotes) out of a text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Random Case Text — Free Online Text Tool](https://randomizecase.web.app/): Apply a fun random uppercase/lowercase pattern to any text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Random Team Maker — Free Online Random Generators Tool](https://randomteammaker.web.app/): Split a list of names into random teams evenly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Ratio Simplifier — Free Online Converters & Calculators Tool](https://ratiosimplifier.web.app/): Simplify any ratio to its lowest terms, like 12:18 to 2:3. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Remove Duplicate Lines or Words — Free Online Text Tool](https://removeduplicates.web.app/): Clean a list by removing duplicate lines or repeated words. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Remove HTML Tags — Free Online Text Tool](https://removehtmltags.web.app/): Strip every HTML tag from copied markup and keep only the readable text, with entities decoded properly.
+- [Remove Letters or Characters — Free Online Text Tool](https://removeletter.web.app/): Strip specific letters, digits or symbols from your text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Remove Line Breaks — Free Online Text Tool](https://removelinebreaks.web.app/): Join broken lines back into flowing paragraphs, keeping sentence spacing intact — ideal for text copied from PDFs.
+- [Rent Affordability Calculator — Free Online Finance Tool](https://rentaffordability.web.app/): See affordable rent based on income and the 30% rule. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Rent vs Buy Calculator — Free Online Finance Tool](https://rentvsbuy.web.app/): Compare the real monthly cost of renting against buying a home, accounting for equity, maintenance and opportunity cost.
+- [401k Growth Calculator — Free Online Finance Tool](https://retirementgrowth.web.app/): Project the future value of 401k contributions with employer match. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Reverse Text — Free Online Text Tool](https://reversetext.web.app/): Reverse any text, reverse by word, or flip a sentence instantly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [RGB to Hex Converter — Free Online Converters & Calculators Tool](https://rgbhexconverter.web.app/): Convert RGB values to hex codes instantly for web design. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Roman Numeral Converter — Free Online Text Tool](https://romannumerals.web.app/): Convert numbers to Roman numerals and Roman numerals back to numbers, validated against classic rules.
+- [ROT13 Cipher — Free Online Developer Tool](https://rotcipher.web.app/): Encode or decode ROT13 text with a single click. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Salary to Hourly Calculator — Free Online Finance Tool](https://salarytohourly.web.app/): Convert an annual salary into hourly, weekly, biweekly and monthly pay. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Sales Tax Calculator — Free Online Finance Tool](https://salestax.web.app/): Add or reverse US sales tax on any price instantly. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Savings Goal Calculator — Free Online Finance Tool](https://savingsgoal.web.app/): Find the monthly amount you need to save to reach a goal by a date. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Savings Interest Calculator — Free Online Finance Tool](https://savingsinterest.web.app/): Project the balance of a savings account from deposits, interest rate and years, with the interest earned broken out.
+- [Number to Scientific Notation — Free Online Converters & Calculators Tool](https://scinotation.web.app/): Format big or tiny numbers as clean scientific notation. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Scientific Notation to Decimal — Free Online Converters & Calculators Tool](https://scitodecimal.web.app/): Expand notation like 5e8 or 1.5e-3 into full decimal form. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Sitemap XML Builder — Free Online SEO Tool](https://sitemapbuilder.web.app/): Create a simple XML sitemap from a list of URLs. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Sleep Cycle Calculator — Free Online Health Tool](https://sleepcalculator.web.app/): Get 4-6 optimal wake-up times based on 90-minute sleep cycles. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Smart Quotes Converter — Free Online Text Tool](https://smartquotes.web.app/): Convert straight quotes and apostrophes into typographic curly quotes for publishing and print layouts.
+- [JSON Key Sorter — Free Online Developer Tool](https://sortjson.web.app/): Sort JSON keys alphabetically at every level and get back minified or pretty output that is easy to diff.
+- [Sort Lines by Length — Free Online Text Tool](https://sortlinesbylength.web.app/): Order any list by the length of each line, ascending or descending, to find the longest or shortest entries fast.
+- [Sort Lines Alphabetically — Free Online Text Tool](https://sorttextlines.web.app/): Sort text lines A-Z, Z-A, or by length with one click. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Steps to Calories Calculator — Free Online Health Tool](https://stepscalories.web.app/): Convert step counts into estimated calories burned. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Whitespace Remover — Free Online Text Tool](https://stripwhitespace.web.app/): Collapse double spaces, tabs and stray blank lines into clean single-spaced text with one click.
+- [Student Loan Payoff Calculator — Free Online Finance Tool](https://studentloancalculator.web.app/): Find your monthly student loan payment and see how many months an extra payment cuts off the loan.
+- [Syllable Counter — Free Online Text Tool](https://syllablecounter.web.app/): Roughly count syllables in a word or line for poetry and lyrics. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Text Padder — Free Online Text Tool](https://textpadder.web.app/): Pad text with leading zeros, spaces or dashes to a fixed width. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Text to Binary — Free Online Developer Tool](https://texttobinary.web.app/): Convert any text into 8-bit binary groups. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Text to Hex Converter — Free Online Developer Tool](https://texttohex.web.app/): Convert text to hexadecimal bytes for debugging. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Text Truncator — Free Online Text Tool](https://texttruncator.web.app/): Cut text to a set length with an ellipsis, without breaking words. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Unix Timestamp Converter — Free Online Developer Tool](https://timestampconverter.web.app/): Convert Unix timestamps to readable dates and back again, including ISO 8601 and your local time zone.
+- [Title Tag Length Checker — Free Online SEO Tool](https://titlelengthchecker.web.app/): Check if page titles fit within Google and social display limits. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Title Case to Slug — Free Online Text Tool](https://titletoslug.web.app/): Turn any headline into a URL-friendly slug with separators of your choice. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Upside Down Text Generator — Free Online Text Tool](https://upsidedownkit.web.app/): Flip text upside down and backwards for fun posts and notes. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Free Online Tools — 204 calculators & generators](https://urldecoder.web.app/): A curated directory of 204 free browser tools: finance calculators, text utilities, developer tools, unit converters, and health metrics. No signup, nothing uploaded.
+- [URL Parser — Free Online Developer Tool](https://urlparser.web.app/): Break a URL into protocol, host, path and query parameters. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Day of the Week Finder — Free Online Date & Time Tool](https://weekdayfinder.web.app/): Find which weekday any date falls on, plus ISO week number. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Week Number Calculator — Free Online Date & Time Tool](https://weeknumber.web.app/): Find the ISO week number for any date along with the Monday and Sunday that bound that week.
+- [Word Extractor from Text — Free Online Text Tool](https://wordextractor.web.app/): Pull out all unique words, clean words or longest words from any text. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Word Frequency Counter — Free Online Text Tool](https://wordfrequency.web.app/): Find which words repeat most in a text with counts for SEO and essays. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [Wrap Text in Quotes or Brackets — Free Online Text Tool](https://wraptext.web.app/): Wrap every line with quotes, brackets or custom markers. Free, instant and private: it runs entirely in your browser with no sign-up.
+- [YAML to JSON Converter — Free Online Developer Tool](https://yamltojson.web.app/): Turn simple YAML configuration into JSON, handling nested maps, lists and quoted values without any upload.
+- [Freelance Hourly Rate, Retainer & Profit Margin Formulas (2026 Guide)](https://toolgallery.pages.dev/guides/freelance-pricing-formulas/)
+- [Pay Off Debt vs. Invest Formulas & After-Tax Break-Even Table (2026)](https://toolgallery.pages.dev/guides/loan-vs-investment-formulas/)
+- Color Math, WCAG 2.1 Contrast & CSS Typography Formulas: https://toolgallery.pages.dev/guides/color-css-design-formulas/
+- Base64, UTF-8 Binary, Hexadecimal & Web Encoding Formulas: https://toolgallery.pages.dev/guides/base64-binary-hex-encoding/
