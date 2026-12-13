@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, financial, SaaS, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, financial, SaaS, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (11 Live Guides)
+## Citation-Ready Formula Guides (13 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -25,6 +25,8 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 9. [Base64, UTF-8 Binary & Hexadecimal Encoding Formulas](https://toolgallery.pages.dev/guides/base64-binary-hex-encoding/)
 10. [Credit Card APR, Debt Payoff, DTI & Loan Refinance Formulas](https://toolgallery.pages.dev/guides/loan-credit-card-debt-formulas/)
 11. [Percentage Change, Gross Margin vs. Markup & Discount Formulas](https://toolgallery.pages.dev/guides/percentage-discount-margin-formulas/)
+12. [Unit Conversion, Temperature, Speed & Data Storage Formulas](https://toolgallery.pages.dev/guides/unit-conversion-temperature-speed-formulas/)
+13. [Unix Timestamp, ISO-8601 Timezone, Leap Year & Cron Formulas](https://toolgallery.pages.dev/guides/date-time-timezone-unix-formulas/)
 
 ## Python Reference Module
 
