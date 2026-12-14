@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (23 Live Guides)
+## Citation-Ready Formula Guides (24 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -37,6 +37,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 21. [Physics Formulas: Kinematics, Newton's Laws, Energy, Ohm's Law & Electrical Power](https://toolgallery.pages.dev/guides/physics-kinematics-ohms-law-power-energy-formulas/)
 22. [Chemistry Formulas: Molarity, Dilution (C1V1=C2V2), Ideal Gas Law & pH](https://toolgallery.pages.dev/guides/chemistry-molarity-ideal-gas-ph-dilution-formulas/)
 23. [Fitness & Nutrition Formulas: BMR, TDEE, Macros, Karvonen Heart Rate, Pace & 1RM](https://toolgallery.pages.dev/guides/fitness-macros-bmr-heart-rate-pace-formulas/)
+24. [SEO & Readability Formulas: Flesch Score, Grade Level, Keyword Density, Reading Time & CTR](https://toolgallery.pages.dev/guides/seo-readability-flesch-keyword-density-ctr-formulas/)
 
 ## Python Reference Module
 
