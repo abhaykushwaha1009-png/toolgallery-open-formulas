@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, financial, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, financial, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (16 Live Guides)
+## Citation-Ready Formula Guides (17 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -30,6 +30,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 14. [Statistics, Standard Deviation, Z-Score & Probability Formulas](https://toolgallery.pages.dev/guides/statistics-probability-standard-deviation-formulas/)
 15. [IPv4 CIDR Subnetting, Usable Hosts & Bandwidth Transfer Formulas](https://toolgallery.pages.dev/guides/networking-subnet-cidr-ipv4-formulas/)
 16. [Regex Patterns, SQL Window Functions, HTTP Status & JWT Anatomy](https://toolgallery.pages.dev/guides/regex-cron-sql-developer-patterns/)
+17. [SaaS Metrics Formulas: MRR, ARR, NRR, Churn, LTV, CAC Payback & Rule of 40](https://toolgallery.pages.dev/guides/saas-metrics-churn-ltv-cac-formulas/)
 
 ## Python Reference Module
 
