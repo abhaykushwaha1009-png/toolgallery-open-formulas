@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (37 Live Guides)
+## Citation-Ready Formula Guides (38 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -51,6 +51,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 35. [Solar Panel Sizing, Inverter Wattage, Battery Bank Ah/kWh & Solar ROI Formulas](https://toolgallery.pages.dev/guides/solar-panel-sizing-inverter-battery-bank-roi-formulas/)
 36. [GPA, Weighted Grade, Final Exam Score Needed & Bell-Curve Scaling Formulas](https://toolgallery.pages.dev/guides/gpa-weighted-grade-exam-score-curve-formulas/)
 37. [Daily Water Intake, 90-Minute Sleep Cycles, VO2 Max & Hydration Formulas](https://toolgallery.pages.dev/guides/water-intake-sleep-cycle-vo2max-hydration-formulas/)
+38. [HTTP Status Codes, IPv4 CIDR Subnetting, Bandwidth & Throughput Formulas](https://toolgallery.pages.dev/guides/http-status-codes-cidr-subnetting-bandwidth-throughput-formulas/)
 
 ## Python Reference Module
 
