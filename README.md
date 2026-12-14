@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (21 Live Guides)
+## Citation-Ready Formula Guides (22 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -35,6 +35,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 19. [Compound Interest, APY vs. APR, CAGR, Inflation & Rule of 72 Formulas](https://toolgallery.pages.dev/guides/compound-interest-cagr-inflation-rule-of-72-formulas/)
 20. [Geometry & Trigonometry Formulas: Area, Volume, Pythagorean Theorem & SOH-CAH-TOA](https://toolgallery.pages.dev/guides/geometry-area-volume-pythagorean-trigonometry-formulas/)
 21. [Physics Formulas: Kinematics, Newton's Laws, Energy, Ohm's Law & Electrical Power](https://toolgallery.pages.dev/guides/physics-kinematics-ohms-law-power-energy-formulas/)
+22. [Chemistry Formulas: Molarity, Dilution (C1V1=C2V2), Ideal Gas Law & pH](https://toolgallery.pages.dev/guides/chemistry-molarity-ideal-gas-ph-dilution-formulas/)
 
 ## Python Reference Module
 
