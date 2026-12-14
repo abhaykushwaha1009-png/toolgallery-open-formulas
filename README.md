@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, electrical energy, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (26 Live Guides)
+## Citation-Ready Formula Guides (27 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -40,6 +40,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 24. [SEO & Readability Formulas: Flesch Score, Grade Level, Keyword Density, Reading Time & CTR](https://toolgallery.pages.dev/guides/seo-readability-flesch-keyword-density-ctr-formulas/)
 25. [E-Commerce Unit Economics Formulas: ROAS, Break-Even ROAS, MER, AOV, Conversion & Cart Abandonment](https://toolgallery.pages.dev/guides/ecommerce-roas-aov-break-even-conversion-formulas/)
 26. [Cloud Storage, Bandwidth, Latency, SLA Uptime & Throughput Formulas](https://toolgallery.pages.dev/guides/cloud-storage-bandwidth-latency-throughput-formulas/)
+27. [Electricity, Watts, Amps, Volts, kWh Cost & Battery Runtime Formulas](https://toolgallery.pages.dev/guides/electricity-watts-amps-volts-kwh-cost-formulas/)
 
 ## Python Reference Module
 
