@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (35 Live Guides)
+## Citation-Ready Formula Guides (36 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -49,6 +49,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 33. [Retirement, 401(k), FIRE Number, Coast FIRE & Safe Withdrawal Rate Formulas](https://toolgallery.pages.dev/guides/retirement-401k-fire-safe-withdrawal-rate-formulas/)
 34. [Shipping, DIM Volumetric Weight, CBM Freight, Pallet Ti-Hi & Landed Cost Formulas](https://toolgallery.pages.dev/guides/shipping-volumetric-weight-dim-freight-packaging-formulas/)
 35. [Solar Panel Sizing, Inverter Wattage, Battery Bank Ah/kWh & Solar ROI Formulas](https://toolgallery.pages.dev/guides/solar-panel-sizing-inverter-battery-bank-roi-formulas/)
+36. [GPA, Weighted Grade, Final Exam Score Needed & Bell-Curve Scaling Formulas](https://toolgallery.pages.dev/guides/gpa-weighted-grade-exam-score-curve-formulas/)
 
 ## Python Reference Module
 
