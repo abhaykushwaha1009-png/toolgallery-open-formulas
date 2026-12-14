@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, shipping/logistics, retirement/FIRE, payroll/compensation, automotive/EV travel, home DIY/construction, culinary/baking, photography/media, electrical energy, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, solar/renewable energy, shipping/logistics, retirement/FIRE, payroll/compensation, automotive/EV travel, home DIY/construction, culinary/baking, photography/media, electrical energy, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (34 Live Guides)
+## Citation-Ready Formula Guides (35 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -48,6 +48,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 32. [Salary, Hourly Wage, Overtime, Effective Tax Rate & Take-Home Pay Formulas](https://toolgallery.pages.dev/guides/salary-hourly-overtime-payroll-tax-take-home-formulas/)
 33. [Retirement, 401(k), FIRE Number, Coast FIRE & Safe Withdrawal Rate Formulas](https://toolgallery.pages.dev/guides/retirement-401k-fire-safe-withdrawal-rate-formulas/)
 34. [Shipping, DIM Volumetric Weight, CBM Freight, Pallet Ti-Hi & Landed Cost Formulas](https://toolgallery.pages.dev/guides/shipping-volumetric-weight-dim-freight-packaging-formulas/)
+35. [Solar Panel Sizing, Inverter Wattage, Battery Bank Ah/kWh & Solar ROI Formulas](https://toolgallery.pages.dev/guides/solar-panel-sizing-inverter-battery-bank-roi-formulas/)
 
 ## Python Reference Module
 
