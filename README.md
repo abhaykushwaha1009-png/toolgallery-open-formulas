@@ -1,6 +1,6 @@
 # ToolGallery Open Formulas & Reference
 
-Open-source mathematical, home DIY/construction, culinary/baking, photography/media, electrical energy, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
+Open-source mathematical, automotive/EV travel, home DIY/construction, culinary/baking, photography/media, electrical energy, cloud infrastructure, e-commerce, SEO/readability, fitness, chemistry, physics, geometry, financial, compounding, real estate, SaaS, statistical, networking, unit conversion, date/time, and developer encoding formulas backing **[ToolGallery](https://toolgallery.pages.dev/)** — a free, privacy-first directory of 118 browser-based calculators, converters, and developer utilities with zero sign-up required.
 
 Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev/)**
 
@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (30 Live Guides)
+## Citation-Ready Formula Guides (31 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -44,6 +44,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 28. [Photography, Exposure Value (EV), Focal Length, DPI Print & Video Bitrate Formulas](https://toolgallery.pages.dev/guides/photography-exposure-focal-length-dpi-print-formulas/)
 29. [Cooking, Baking, Kitchen Measurement & Recipe Scaling Formulas](https://toolgallery.pages.dev/guides/cooking-baking-kitchen-measurement-conversion-formulas/)
 30. [Home DIY, Square Footage, Paint, Flooring, Concrete & Roof Pitch Formulas](https://toolgallery.pages.dev/guides/home-diy-paint-flooring-concrete-square-footage-formulas/)
+31. [Fuel Economy (MPG), EV Charging Cost, Road Trip & Cost-per-Mile Formulas](https://toolgallery.pages.dev/guides/fuel-economy-mpg-ev-charging-travel-cost-formulas/)
 
 ## Python Reference Module
 
