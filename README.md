@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (39 Live Guides)
+## Citation-Ready Formula Guides (40 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -53,6 +53,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 37. [Daily Water Intake, 90-Minute Sleep Cycles, VO2 Max & Hydration Formulas](https://toolgallery.pages.dev/guides/water-intake-sleep-cycle-vo2max-hydration-formulas/)
 38. [HTTP Status Codes, IPv4 CIDR Subnetting, Bandwidth & Throughput Formulas](https://toolgallery.pages.dev/guides/http-status-codes-cidr-subnetting-bandwidth-throughput-formulas/)
 39. [Regex, Text Case, Word Count, URL Slug & UTF-8 Encoding Formulas](https://toolgallery.pages.dev/guides/regex-text-case-word-count-slug-encoding-formulas/)
+40. [Ratio, Proportion, Fraction, Scientific Notation & Roman Numeral Formulas](https://toolgallery.pages.dev/guides/ratio-proportion-fraction-scientific-notation-roman-numerals-formulas/)
 
 ## Python Reference Module
 
