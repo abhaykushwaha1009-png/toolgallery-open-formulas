@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (44 Live Guides)
+## Citation-Ready Formula Guides (45 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -58,6 +58,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 42. [U.S. Navy Body Fat %, Ideal Body Weight, Calorie Deficit & MET Steps Formulas](https://toolgallery.pages.dev/guides/navy-body-fat-ideal-weight-calorie-deficit-steps-met-formulas/)
 43. [JSON, YAML, CSV, HTML Entities, URL Encoding & SEO Meta Tag Rules](https://toolgallery.pages.dev/guides/json-yaml-csv-html-entity-url-slug-seo-meta-rules/)
 44. [Caesar Cipher, ROT13, NATO Phonetic, Syllable, Palindrome & Zipf's Law Rules](https://toolgallery.pages.dev/guides/caesar-rot13-nato-phonetic-syllable-palindrome-zipf-rules/)
+45. [Zeller's Congruence, ISO 8601 Week Number, Business Days, JDN & Duration Math Formulas](https://toolgallery.pages.dev/guides/zeller-weekday-iso8601-week-business-days-julian-duration-formulas/)
 
 ## Python Reference Module
 
