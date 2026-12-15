@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (43 Live Guides)
+## Citation-Ready Formula Guides (44 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -57,6 +57,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 41. [50/30/20 Budget Rule, Emergency Fund, Net Worth, Credit Utilization & Sales Tax Formulas](https://toolgallery.pages.dev/guides/budget-50-30-20-emergency-fund-net-worth-credit-utilization-formulas/)
 42. [U.S. Navy Body Fat %, Ideal Body Weight, Calorie Deficit & MET Steps Formulas](https://toolgallery.pages.dev/guides/navy-body-fat-ideal-weight-calorie-deficit-steps-met-formulas/)
 43. [JSON, YAML, CSV, HTML Entities, URL Encoding & SEO Meta Tag Rules](https://toolgallery.pages.dev/guides/json-yaml-csv-html-entity-url-slug-seo-meta-rules/)
+44. [Caesar Cipher, ROT13, NATO Phonetic, Syllable, Palindrome & Zipf's Law Rules](https://toolgallery.pages.dev/guides/caesar-rot13-nato-phonetic-syllable-palindrome-zipf-rules/)
 
 ## Python Reference Module
 
