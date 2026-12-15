@@ -12,7 +12,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 - **Text & SEO Utilities:** [https://toolgallery.pages.dev/text/](https://toolgallery.pages.dev/text/)
 - **Health & Fitness:** [https://toolgallery.pages.dev/health/](https://toolgallery.pages.dev/health/)
 
-## Citation-Ready Formula Guides (41 Live Guides)
+## Citation-Ready Formula Guides (42 Live Guides)
 
 1. [Finance & Compound Growth Formulas](https://toolgallery.pages.dev/guides/finance-formulas/)
 2. [Developer & Encoding Cheat Sheet](https://toolgallery.pages.dev/guides/developer-cheatsheet/)
@@ -55,6 +55,7 @@ Live Directory: **[https://toolgallery.pages.dev/](https://toolgallery.pages.dev
 39. [Regex, Text Case, Word Count, URL Slug & UTF-8 Encoding Formulas](https://toolgallery.pages.dev/guides/regex-text-case-word-count-slug-encoding-formulas/)
 40. [Ratio, Proportion, Fraction, Scientific Notation & Roman Numeral Formulas](https://toolgallery.pages.dev/guides/ratio-proportion-fraction-scientific-notation-roman-numerals-formulas/)
 41. [50/30/20 Budget Rule, Emergency Fund, Net Worth, Credit Utilization & Sales Tax Formulas](https://toolgallery.pages.dev/guides/budget-50-30-20-emergency-fund-net-worth-credit-utilization-formulas/)
+42. [U.S. Navy Body Fat %, Ideal Body Weight, Calorie Deficit & MET Steps Formulas](https://toolgallery.pages.dev/guides/navy-body-fat-ideal-weight-calorie-deficit-steps-met-formulas/)
 
 ## Python Reference Module
 
